@@ -1,0 +1,26 @@
+image,issue,status,reason,reviewer
+d22_wb19.jpg,Prelabel gán túi thành person S3,fixed,"Vật trên ghế là túi, không phải người; đổi box sang item seat=S3",Đặng Gia Tuấn
+d22_wb16.jpg,Prelabel gán túi thành person S3,fixed,"Vật trên ghế là túi, không phải người; đổi box sang item seat=S3",Đặng Gia Tuấn
+d22_wb12.jpg,Prelabel gán túi thành person S5,fixed,"Vật trên ghế là túi, không phải người; đổi box sang item seat=S5",Đặng Gia Tuấn
+d22_wb13.jpg,Prelabel có child_seat nhưng thiếu person trẻ ngồi trong ghế,fixed,"Thêm person age=child, can_review=true, cùng seat với child_seat",Đặng Gia Tuấn
+d22_wb15.jpg,Prelabel có person trẻ nhưng thiếu child_seat,fixed,Thêm child_seat seat=S5 cho ghế trẻ bé đang ngồi; person child bật can_review,Đặng Gia Tuấn
+d22_wb11.jpg,Checker báo E_SEAT_LAYOUT: prelabel gán seat=S1,fixed,"Đã bỏ S1; gán lại theo chỗ hông: một người S5, một người S3",Đặng Gia Tuấn
+d22_wb14.jpg,Checker báo R_DUP_SEAT: hai person cùng ghế S3,fixed,"Xoá box person thừa, giữ một person adult S3",Đặng Gia Tuấn
+d22_wb01.jpg,"Pose chưa đủ scope: 5/17 điểm visible, cả 5 mốc đầu (ID 1–5) đều outside",fixed,"Reviewer loại khỏi scope pose: ảnh tối, người bị che, không có mốc đầu nên OUT_OF_SCOPE; bỏ skeleton, giữ nguyên box OMS person S3",Hoàng Minh Hải
+d22_wb13.jpg,Thiếu skeleton trong pose export,fixed,"Hạnh đã vẽ skeleton cho bé trong ghế trẻ: seat S3 trùng box person child, 8/17 điểm visible, mốc đầu 1–3 occluded nên IN_SCOPE",Nguyễn Thị Hồng Hạnh
+d22_wb04.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S3; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb05.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S3; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb08.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S3; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb13.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S3; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb15.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S5; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb17.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S3; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb18.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S3; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb20.jpg,R_PENDING: person child có can_review=true,confirmed,"Reviewer xác nhận age=child có căn cứ: người nhỏ ngồi trong child_seat cùng ghế S5; giữ can_review=true theo guideline, không phải lỗi",Hoàng Minh Hải
+d22_wb05.jpg,Pose chưa đủ scope: 11/17 điểm visible nhưng cả 5 mốc đầu (ID 1–5) outside,fixed,"Reviewer loại khỏi scope pose (OUT_OF_SCOPE, không có mốc đầu); bỏ skeleton 34a27eb5dca8b327-p1, giữ box trẻ 34a27eb5dca8b327-b1 S3",Hoàng Minh Hải
+d22_wb03.jpg,Skeleton người bên phải ảnh ghi seat=S3 nhưng hông nằm trong box person S5,fixed,"Hông trái/phải ở x≈591 và 698, nằm trong box person S5 736df97a23bc2eb4-b2; đổi seat skeleton 736df97a23bc2eb4-p2 sang S5",Hoàng Minh Hải
+d22_wb08.jpg,"Bất đồng hai lượt: box person child S3 lệch, IoU before/Trang 0,79 (<0,85)",fixed,"Nhãn và thuộc tính trùng; lấy box trung bình toạ độ hai lượt cho exports/after (IoU với mỗi lượt ≈0,89)",Hoàng Minh Hải
+d22_wb13.jpg,"Bất đồng hai lượt: box person child S3 lệch, IoU before/Trang 0,84",fixed,"Nhãn và thuộc tính trùng; lấy box trung bình toạ độ hai lượt cho exports/after (IoU với mỗi lượt ≈0,91)",Hoàng Minh Hải
+d22_wb08.jpg,"Bất đồng occluded: before bật, Trang tắt (child_seat S3, person S5); tương tự wb13 child_seat, wb15 person S3, wb17 child_seat S3",fixed,"Giữ occluded=1 vì một lượt đã thấy phần bị che; nhãn, seat, IoU ≥0,90 đều khớp",Hoàng Minh Hải
+d22_wb13.jpg,Bất đồng pose bé S3: Trang đánh ID theo bên cơ thể (đảo trái/phải 7 cặp) và để outside cho mốc đầu 1–3 có toạ độ trong khung,fixed,"Theo guideline ID chẵn là bên phải ảnh và outside chỉ dùng ngoài khung; giữ skeleton lượt 1 (Hạnh), IN_SCOPE",Hoàng Minh Hải
+d22_wb08.jpg,"Bất đồng pose người S5: điểm 16 before occluded, Trang outside tại y=660 (ngoài khung 640)",fixed,Điểm 16 nằm ngoài khung nên lấy outside của Trang; điểm 17 y≈639 còn trong khung nên giữ occluded,Hoàng Minh Hải
+d22_wb08.jpg,"Bất đồng pose người S5: mốc đầu 1–4 lệch 50–94 px giữa hai lượt; điểm 5 before occluded, Trang visible",fixed,Reviewer mở ảnh trong CVAT xác nhận vị trí đầu theo lượt 1 (Hạnh) đúng; giữ toạ độ và trạng thái điểm 1–5 của lượt 1 trong exports/after,Hoàng Minh Hải

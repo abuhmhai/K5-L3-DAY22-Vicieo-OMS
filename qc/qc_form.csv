@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"exports/before/oms.xml có 20 person (12 adult, 8 child) trên 16/20 ảnh; wb06, wb07, wb10, wb16 không có người (ghế trống/chỉ có ghế trẻ hoặc đồ). Tuấn đã thêm person child thiếu ở wb13 và bỏ 3 person giả (túi) ở wb12, wb16, wb19 (review_log).",Hoàng Minh Hải
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"15 child_seat trên 12 ảnh (wb04, 05, 06, 07, 08, 09, 13, 15, 16, 17, 18, 20), gồm cả ghế trống ở wb06, wb07, wb16. Tuấn đã thêm child_seat thiếu ở wb15 (review_log).",Hoàng Minh Hải
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Checker before 0 E_SEAT_LAYOUT, 0 R_DUP_SEAT. Chỉ dùng S3/S5 (25 và 15 box), không còn S1/S2. wb11 đổi S1 sang S3/S5, wb14 bỏ person trùng ghế S3 (review_log).",Hoàng Minh Hải
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"8 person child đều can_review=true; checker 0 R_CHILD_REVIEW_FLAG, 0 R_CHILD_DRIVER. 8 R_PENDING trong reports/before/issues.csv đều là can_review đã bật đúng.",Hoàng Minh Hải
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Belt: 16 not_fastened, 4 unknown, 0 fastened; checker 0 R_BELT_OCC. Ảnh tối hoặc đai bị che dùng unknown theo quy ước calibration; trẻ trong ghế trẻ xét đai của ghế trẻ.",Hoàng Minh Hải
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"5 item, trong đó có túi ở wb12, wb16, wb19 do Tuấn đổi từ person. Checker 0 R_SMALL_ITEM; không item nào dưới 0,2% diện tích ảnh. Không gán bộ phận xe (dây đai, tựa đầu) thành item.",Hoàng Minh Hải
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,0 E_BBOX trong reports/before; 11/40 box có occluded=1 cho phần bị che. Box ôm phần nhìn thấy theo guideline.,Hoàng Minh Hải
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Export CVAT for images 1.1 ở cấp task; oms.xml 20 ảnh, pose.xml 8 ảnh (6 có skeleton; wb01, wb05 loại khỏi scope vì không có mốc đầu). normalize 0 parse warning, 0 E_SCHEMA; mọi box đủ thuộc tính (person: seat/age/belt/can_review; child_seat, item: seat).",Hoàng Minh Hải
